@@ -593,13 +593,13 @@
   </footer>
   <script data-goatcounter="https://suvarnanagamulasthana.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script>
-    fetch("https://suvarnanagamulasthana.goatcounter.com/counter/%2F.json", { cache: "no-store" })
+    fetch("https://suvarnanagamulasthana.goatcounter.com/counter/TOTAL.json", { cache: "no-store" })
       .then(function (response) {
         if (!response.ok) throw new Error("Visitor count request failed: " + response.status);
         return response.json();
       })
       .then(function (data) {
-        document.getElementById("visitor-count").textContent = new Intl.NumberFormat().format(data.count);
+        document.getElementById("visitor-count").textContent = data.count;
       })
       .catch(function (error) {
         console.error(error);
