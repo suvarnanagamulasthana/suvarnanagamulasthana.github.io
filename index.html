@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Suvarna Naga Moolasthana, Paniyoor</title>
+  <meta name="description" content="History, pooja, trustees and location of Suvarna Naga Moolasthana, Paniyoor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Serif+Kannada:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #173f2b;
+      --green-2: #22583a;
+      --cream: #fbf7ea;
+      --paper: #fffdf7;
+      --gold: #e5ad32;
+      --red: #943126;
+      --ink: #1d2a20;
+      --muted: #687268;
+      --line: #dedfce;
+      --shadow: 0 14px 34px rgba(31, 48, 34, .10);
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font: 400 1rem/1.75 "Noto Sans Kannada", sans-serif;
+    }
+    img, video { max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: "Noto Serif Kannada", serif;
+      line-height: 1.25;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 32rem;
+      display: grid;
+      align-content: end;
+      overflow: hidden;
+      isolation: isolate;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(10, 32, 20, .18), rgba(10, 32, 20, .92)),
+        url("media/p1.jpg") center 38% / cover no-repeat,
+        var(--green);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(229, 173, 50, .18), transparent 22rem),
+        linear-gradient(90deg, rgba(23, 63, 43, .42), transparent);
+    }
+    .hero-inner {
+      width: min(72rem, calc(100% - 3rem));
+      margin: 0 auto;
+      padding: 7rem 0 4.5rem;
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: .55rem;
+      align-items: center;
+      margin-bottom: .8rem;
+      color: #ffe39a;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .78rem;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 2.2rem;
+      height: 2px;
+      background: var(--gold);
+    }
+    .hero h1 {
+      max-width: 14ch;
+      font-size: clamp(2.35rem, 7vw, 5.2rem);
+      text-wrap: balance;
+    }
+    .hero-subtitle {
+      margin: .8rem 0 0;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      color: #f1eddc;
+    }
+    .trust-line {
+      margin-top: 1.25rem;
+      color: #dcd8c7;
+      font-size: .9rem;
+    }
+
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 253, 247, .96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    nav {
+      width: min(72rem, calc(100% - 3rem));
+      height: 4.5rem;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: .35rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    nav::-webkit-scrollbar { display: none; }
+    nav a {
+      flex: 0 0 auto;
+      padding: .55rem .8rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      color: var(--green);
+    }
+    nav a:hover, nav a:focus-visible {
+      background: #edf1df;
+      outline: none;
+    }
+
+    main {
+      width: min(72rem, calc(100% - 3rem));
+      margin: 0 auto;
+    }
+    section {
+      padding: 5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .section-heading h2 {
+      color: var(--red);
+      font-size: clamp(1.8rem, 4vw, 2.55rem);
+    }
+    .section-heading span {
+      color: var(--muted);
+      font-size: .88rem;
+      white-space: nowrap;
+    }
+    .notice {
+      max-width: 42rem;
+      padding: 1.1rem 1.25rem;
+      border-left: 4px solid var(--gold);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .history-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+    .history-grid p:first-child {
+      margin-top: 0;
+      font-size: 1.08rem;
+    }
+    .history-grid p:last-child { margin-top: 0; }
+
+    .festival-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .festival {
+      min-height: 9rem;
+      padding: 1.4rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+    }
+    .festival h3 { color: var(--green); font-size: 1.2rem; }
+    .festival p { margin: .5rem 0 0; color: var(--muted); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1rem;
+    }
+    figure {
+      margin: 0;
+      grid-column: span 4;
+      min-width: 0;
+    }
+    figure:nth-child(1), figure:nth-child(2) { grid-column: span 6; }
+    figure a {
+      position: relative;
+      display: block;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: .6rem;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(229,173,50,.4), transparent 12%),
+        linear-gradient(135deg, #dfe7d1, #f6efcf);
+    }
+    figure:nth-child(1) a, figure:nth-child(2) a { aspect-ratio: 16 / 10; }
+    figure img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .35s ease;
+    }
+    figure a:hover img { transform: scale(1.025); }
+    figcaption { padding-top: .55rem; color: var(--muted); font-size: .86rem; }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: .6rem;
+      background: #102419;
+    }
+
+    .trustees {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 1.5rem;
+    }
+    .card {
+      padding: 1.5rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: .6rem;
+    }
+    .trust-list { display: grid; }
+    .trust-row {
+      display: grid;
+      grid-template-columns: minmax(8rem, .8fr) 1.2fr;
+      gap: 1rem;
+      padding: .8rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .trust-row:first-child { padding-top: 0; }
+    .trust-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .trust-row span:first-child { color: var(--muted); }
+    .members {
+      columns: 2;
+      column-gap: 2rem;
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    .contact-card {
+      padding: 1.5rem;
+      border-radius: .6rem;
+      background: var(--green);
+      color: #fff;
+    }
+    .contact-card a { color: #ffe39a; }
+    .contact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .contact-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .8rem 0;
+      border-bottom: 1px solid rgba(255,255,255,.16);
+    }
+    .contact-list li:last-child { border-bottom: 0; }
+    .contact-list small { display: block; color: #cbd7cb; }
+    .contact-list a { text-decoration: none; }
+    .map-link {
+      display: inline-block;
+      margin-top: 1.2rem;
+      font-weight: 700;
+    }
+
+    footer {
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      background: var(--green);
+      color: #eaeede;
+      font-size: .88rem;
+    }
+
+    @media (max-width: 760px) {
+      .hero { min-height: 27rem; }
+      .hero-inner, main, nav { width: min(100% - 2rem, 72rem); }
+      .hero-inner { padding-bottom: 3rem; }
+      .nav-wrap { position: relative; }
+      nav { height: 4rem; }
+      section { padding: 3.5rem 0; }
+      .section-heading { align-items: start; flex-direction: column; gap: .4rem; }
+      .history-grid, .festival-list, .trustees, .contact-grid, .videos {
+        grid-template-columns: 1fr;
+      }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      figure, figure:nth-child(1), figure:nth-child(2) { grid-column: span 1; }
+      figure:nth-child(1) a, figure:nth-child(2) a { aspect-ratio: 4 / 3; }
+      .members { columns: 1; }
+      .trust-row { grid-template-columns: 1fr; gap: .1rem; }
+      .contact-list li { flex-direction: column; gap: .15rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      figure img { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Paniyoor · Udupi</div>
+      <h1>ಸುವರ್ಣ ನಾಗ ಮೂಲಸ್ಥಾನ</h1>
+      <p class="hero-subtitle">Suvarna Naga Moolasthana, Paniyoor</p>
+      <p class="trust-line">Managed by Suvarna Naga Moolasthana Seva Trust ®</p>
+    </div>
+  </header>
+
+  <div class="nav-wrap">
+    <nav aria-label="Primary navigation">
+      <a href="#notices">Notices</a>
+      <a href="#history">History</a>
+      <a href="#pooja">Pooja</a>
+      <a href="#photos">Photos</a>
+      <a href="#trustees">Trustees</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <section id="notices">
+      <div class="section-heading">
+        <h2>ಪ್ರಕಟಣೆಗಳು · Notices</h2>
+      </div>
+      <p class="notice">No notices at present.</p>
+    </section>
+
+    <section id="history">
+      <div class="section-heading">
+        <h2>ಇತಿಹಾಸ · History</h2>
+        <span>About 500 years of worship</span>
+      </div>
+      <div class="history-grid">
+        <p lang="kn">ಸುಮಾರು 500 ವರ್ಷಗಳಿಂದಲೂ ಪವಿತ್ರ ಮತ್ತು ಕಾರಣಿಕ ಕ್ಷೇತ್ರವಾದ ಇಲ್ಲಿ ನಾಗದೇವರ ಆರಾಧನೆ, ಪೂಜೆ, ತನು-ತಂಬಿಲ ಮುಂತಾದ ಧಾರ್ಮಿಕ ಕಾರ್ಯಗಳು ನಡೆಯುತ್ತಾ ಬಂದಿವೆ. ಪ್ರಧಾನ ಅರ್ಚಕರಾದ ಶ್ರೀ ವಾಸುದೇವ ಭಟ್ ಅವರಿಗೆ ತಿಳಿದಂತೆ, ಅವರ ಅಜ್ಜನ ಕಾಲದಿಂದಲೂ ಅವರ ಮನೆತನ ಇಲ್ಲಿ ಪೂಜೆ ನೆರವೇರಿಸುತ್ತಿದೆ. ಸುವರ್ಣ ಬಳಿಯವರು ಈ ಕ್ಷೇತ್ರವನ್ನು ನಂಬಿ ಆರಾಧಿಸುತ್ತಿದ್ದು, ಅನೇಕ ಪವಾಡಗಳು ನಡೆದಿವೆ ಎಂಬ ನಂಬಿಕೆ ಇದೆ. ಸ್ಥಳೀಯ ಎಲ್ಲಾ ಜಾತಿಯವರೂ ಇಲ್ಲಿ ಸೇವೆ ಮತ್ತು ಪೂಜೆ ಸಲ್ಲಿಸುತ್ತಾರೆ.</p>
+        <p>Naga Devaru has been worshipped at this sacred place for about 500 years, with pooja and tanu-tambila. As the chief priest, Sri Vasudeva Bhat, understands it, his family has performed the pooja since his grandfather’s time. The Suvarna bari worships here with deep faith, and many miracles are believed to have happened. Devotees believe that worship with devotion brings fulfilment, and local people of all castes come to offer seva and pooja.</p>
+      </div>
+    </section>
+
+    <section id="pooja">
+      <div class="section-heading">
+        <h2>ಪೂಜೆ · Pooja and festivals</h2>
+      </div>
+      <div class="festival-list">
+        <article class="festival"><h3>Nagara Panchami</h3><p>Date to be announced</p></article>
+        <article class="festival"><h3>Annual pooja</h3><p>Date to be announced</p></article>
+        <article class="festival"><h3>Other pooja</h3><p>Details to be announced</p></article>
+      </div>
+    </section>
+
+    <section id="photos">
+      <div class="section-heading">
+        <h2>ಚಿತ್ರಗಳು · Photos</h2>
+        <span>Moments at the moolasthana</span>
+      </div>
+      <div class="gallery">
+        <figure><a href="media/p1.jpg" target="_blank" rel="noopener"><img src="media/p1.jpg" alt="Flower decoration, March 2026" loading="lazy"></a><figcaption>Flower decoration · March 2026</figcaption></figure>
+        <figure><a href="media/p6.jpg" target="_blank" rel="noopener"><img src="media/p6.jpg" alt="Pooja and aarati, August 2024" loading="lazy"></a><figcaption>Pooja and aarati · August 2024</figcaption></figure>
+        <figure><a href="media/p5.jpg" target="_blank" rel="noopener"><img src="media/p5.jpg" alt="Naga stones with garlands, 2024" loading="lazy"></a><figcaption>Naga stones with garlands · 2024</figcaption></figure>
+        <figure><a href="media/p8.jpg" target="_blank" rel="noopener"><img src="media/p8.jpg" alt="Naga mandala rangoli, 2022" loading="lazy"></a><figcaption>Naga mandala rangoli · 2022</figcaption></figure>
+        <figure><a href="media/p2.jpg" target="_blank" rel="noopener"><img src="media/p2.jpg" alt="Naga stones and mound" loading="lazy"></a><figcaption>Naga stones and mound</figcaption></figure>
+        <figure><a href="media/p7.jpg" target="_blank" rel="noopener"><img src="media/p7.jpg" alt="Family lunch" loading="lazy"></a><figcaption>Family lunch</figcaption></figure>
+        <figure><a href="media/p4.jpg" target="_blank" rel="noopener"><img src="media/p4.jpg" alt="Members at the moolasthana" loading="lazy"></a><figcaption>Members at the moolasthana</figcaption></figure>
+        <figure><a href="media/p3.jpg" target="_blank" rel="noopener"><img src="media/p3.jpg" alt="Family gathering" loading="lazy"></a><figcaption>Family gathering</figcaption></figure>
+      </div>
+      <div class="videos">
+        <video controls preload="none" playsinline poster="media/v1.jpg" src="media/v1.mp4"></video>
+        <video controls preload="none" playsinline poster="media/v2.jpg" src="media/v2.mp4"></video>
+      </div>
+    </section>
+
+    <section id="trustees">
+      <div class="section-heading">
+        <h2>ಟ್ರಸ್ಟಿಗಳು · Trustees</h2>
+      </div>
+      <div class="trustees">
+        <div class="card">
+          <div class="trust-list">
+            <div class="trust-row"><span>Honorary President</span><strong>Janardhan C Poojary</strong></div>
+            <div class="trust-row"><span>President &amp; Managing Trustee</span><strong>Suresh Poojary, Kodavoor</strong></div>
+            <div class="trust-row"><span>Vice President</span><strong>Shankar Poojary</strong></div>
+            <div class="trust-row"><span>Secretary</span><strong>Surendra M Poojary</strong></div>
+            <div class="trust-row"><span>Treasurer</span><strong>Rathish V Poojary</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:.8rem">Members</h3>
+          <ul class="members">
+            <li>Vikas Raju C Poojary</li>
+            <li>Sandesh</li>
+            <li>Rajesh Sundar</li>
+            <li>Jayanth Poojary</li>
+            <li>Varun Kumar</li>
+            <li>Uday Kumar</li>
+            <li>Dinesh Poojary</li>
+            <li>Dayananda</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-heading">
+        <h2>ಸಂಪರ್ಕ · Contact and location</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Trust office</h3>
+          <p><a href="mailto:suvarnanagamulasthana@gmail.com">suvarnanagamulasthana@gmail.com</a></p>
+          <ul class="contact-list">
+            <li><span>Suresh Poojary<small>President &amp; Managing Trustee</small></span><a href="tel:+919900458580">99004 58580</a></li>
+            <li><span>Janardhan C Poojary<small>Honorary President</small></span><a href="tel:+919964375359">99643 75359</a></li>
+            <li><span>Shankar Poojary<small>Vice President</small></span><a href="tel:+919945346948">99453 46948</a></li>
+            <li><span>Surendra M Poojary<small>Secretary</small></span><a href="tel:+919900458580">99004 58580</a></li>
+            <li><span>Rathish V Poojary<small>Treasurer</small></span><a href="tel:+918088116562">80881 16562</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Location</h3>
+          <p lang="kn">ಸುವರ್ಣ ಮೂಲಸ್ಥಾನ, ಪಣಿಯೂರು, ಉಚ್ಚಿಲ, ಕಾಪು ತಾಲೂಕು, ಉಡುಪಿ ಜಿಲ್ಲೆ – 574 117</p>
+          <p>Paniyoor, Uchila, Kapu Taluk, Udupi District – 574 117</p>
+          <a class="map-link" href="https://maps.app.goo.gl/RVxtSFLcZxqPshyg6" target="_blank" rel="noopener">Open in Google Maps →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Managed by Suvarna Naga Moolasthana Seva Trust ®<br>
+    Paniyooru village, Kapu Taluk, Udupi District · Suvarna bari taravadu, Paniyoor
+  </footer>
+  <script>
+    document.querySelectorAll("img").forEach(function (image) {
+      image.addEventListener("error", function () {
+        image.style.display = "none";
+      });
+    });
+  </script>
+</body>
+</html>
