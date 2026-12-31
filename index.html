@@ -184,11 +184,42 @@
       white-space: nowrap;
     }
     .notice {
-      max-width: 42rem;
-      padding: 1.1rem 1.25rem;
-      border-left: 4px solid var(--gold);
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: clamp(1.5rem, 5vw, 3rem);
+      border: 1px solid #c9a84d;
+      border-top: 6px solid var(--green);
       background: var(--paper);
       box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .notice-letterhead {
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--line);
+      color: var(--green);
+    }
+    .notice-letterhead h3 { font-size: clamp(1.15rem, 3vw, 1.6rem); }
+    .notice-title {
+      margin: 1.5rem 0 1rem;
+      color: var(--red);
+      font-size: clamp(1.3rem, 3.5vw, 1.8rem);
+    }
+    .notice-date {
+      display: inline-block;
+      margin: 0 auto 1.25rem;
+      padding: .45rem 1rem;
+      border-radius: 999px;
+      background: #f5efd9;
+      color: var(--green);
+      font-weight: 700;
+    }
+    .notice-copy { text-align: left; }
+    .notice-copy p { margin: .9rem 0; }
+    .notice-signoff {
+      margin-top: 1.5rem !important;
+      color: var(--green);
+      font-weight: 700;
+      text-align: right;
     }
 
     .history-grid {
@@ -388,7 +419,18 @@
       <div class="section-heading">
         <h2>ಪ್ರಕಟಣೆಗಳು · Notices</h2>
       </div>
-      <p class="notice">No notices at present.</p>
+      <article class="notice" lang="kn" aria-labelledby="notice-title">
+        <header class="notice-letterhead">
+          <h3>💐 ಸುವರ್ಣ ಮೂಲಸ್ಥಾನ ಅಭಿವೃದ್ಧಿ ಸಮಿತಿ, ಪಣಿಯೂರು 💐</h3>
+        </header>
+        <h3 class="notice-title" id="notice-title">📢 ಪ್ರಮುಖ ಸಭೆಯ ಪ್ರಕಟಣೆ 📢</h3>
+        <p class="notice-date">ದಿನಾಂಕ: 03/01/2027, ಭಾನುವಾರ ಸಂಜೆ 4 ಗಂಟೆಗೆ</p>
+        <div class="notice-copy">
+          <p>ಸುವರ್ಣ ಮೂಲಸ್ಥಾನಕ್ಕೆ ಸಂಬಂಧಪಟ್ಟ ಮಹತ್ವದ ವಿಷಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಲು ಪ್ರಮುಖ ಸಭೆಯನ್ನು ಕರೆಯಲಾಗಿದೆ.</p>
+          <p>ಆದ್ದರಿಂದ ಮೂಲಸ್ಥಾನಕ್ಕೆ ಸಂಬಂಧಪಟ್ಟ ಸಮಸ್ತ ಕುಟುಂಬಸ್ಥರು ಈ ಸಭೆಗೆ ಕಡ್ಡಾಯವಾಗಿ ಹಾಜರಾಗಿ, ಸಭೆಯನ್ನು ಯಶಸ್ವಿಗೊಳಿಸಬೇಕಾಗಿ ಸಮಿತಿಯ ಪರವಾಗಿ ವಿನಮ್ರವಾಗಿ ವಿನಂತಿಸಿಕೊಳ್ಳುತ್ತೇವೆ. 🙏</p>
+          <p class="notice-signoff">ಇಂತಿ,<br>ಸುವರ್ಣ ಮೂಲಸ್ಥಾನ ಅಭಿವೃದ್ಧಿ ಸಮಿತಿ, ಪಣಿಯೂರು.</p>
+        </div>
+      </article>
     </section>
 
     <section id="history">
