@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Suvarna Naga Moolasthana, Paniyoor</title>
   <meta name="description" content="History, pooja, trustees and location of Suvarna Naga Moolasthana, Paniyoor.">
+  <meta name="theme-color" content="#173f2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suvarna Naga Moolasthana, Paniyoor">
+  <meta property="og:description" content="History, pooja, trustees and location of Suvarna Naga Moolasthana, Paniyoor.">
+  <meta property="og:url" content="https://suvarnanagamulasthana.github.io/">
+  <meta property="og:image" content="https://suvarnanagamulasthana.github.io/media/p1.jpg">
+  <meta property="og:image:alt" content="Naga stones and shrine decorated with flower garlands">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Serif+Kannada:wght@600;700&display=swap" rel="stylesheet">
@@ -47,24 +56,41 @@
       overflow: hidden;
       isolation: isolate;
       color: #fff;
-      background:
-        linear-gradient(180deg, rgba(10, 32, 20, .18), rgba(10, 32, 20, .92)),
-        url("media/p1.jpg") center 38% / cover no-repeat,
-        var(--green);
+      background: var(--green);
+    }
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 38%;
     }
     .hero::before {
       content: "";
       position: absolute;
       inset: 0;
-      z-index: -1;
-      background:
-        radial-gradient(circle at 15% 20%, rgba(229, 173, 50, .18), transparent 22rem),
-        linear-gradient(90deg, rgba(23, 63, 43, .42), transparent);
+      z-index: 0;
+      background: linear-gradient(180deg, rgba(10, 32, 20, .18), rgba(10, 32, 20, .92));
+      pointer-events: none;
     }
     .hero-inner {
+      position: relative;
+      z-index: 1;
       width: min(72rem, calc(100% - 3rem));
       margin: 0 auto;
       padding: 7rem 0 4.5rem;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(229, 173, 50, .18), transparent 22rem),
+        linear-gradient(90deg, rgba(23, 63, 43, .42), transparent);
     }
     .eyebrow {
       display: inline-flex;
@@ -227,6 +253,10 @@
       gap: 1rem;
       margin-top: 2.5rem;
     }
+    .video-heading {
+      margin: 2.5rem 0 1rem;
+      color: var(--green);
+    }
     video {
       width: 100%;
       aspect-ratio: 16 / 9;
@@ -331,9 +361,10 @@
 </head>
 <body>
   <header class="hero">
+    <img class="hero-image" src="media/p1.jpg" alt="Naga stones and shrine decorated with flower garlands" fetchpriority="high">
     <div class="hero-inner">
       <div class="eyebrow">Paniyoor · Udupi</div>
-      <h1>ಸುವರ್ಣ ನಾಗ ಮೂಲಸ್ಥಾನ</h1>
+      <h1 lang="kn">ಸುವರ್ಣ ನಾಗ ಮೂಲಸ್ಥಾನ</h1>
       <p class="hero-subtitle">Suvarna Naga Moolasthana, Paniyoor</p>
       <p class="trust-line">Managed by Suvarna Naga Moolasthana Seva Trust ®</p>
     </div>
@@ -395,9 +426,10 @@
         <figure><a href="media/p4.jpg" target="_blank" rel="noopener"><img src="media/p4.jpg" alt="Members at the moolasthana" loading="lazy"></a><figcaption>Members at the moolasthana</figcaption></figure>
         <figure><a href="media/p3.jpg" target="_blank" rel="noopener"><img src="media/p3.jpg" alt="Family gathering" loading="lazy"></a><figcaption>Family gathering</figcaption></figure>
       </div>
+      <h3 class="video-heading">Videos</h3>
       <div class="videos">
-        <video controls preload="none" playsinline poster="media/v1.jpg" src="media/v1.mp4"></video>
-        <video controls preload="none" playsinline poster="media/v2.jpg" src="media/v2.mp4"></video>
+        <video controls preload="none" playsinline poster="media/v1.jpg" src="media/v1.mp4" aria-label="Pooja video, first recording"></video>
+        <video controls preload="none" playsinline poster="media/v2.jpg" src="media/v2.mp4" aria-label="Pooja video, second recording"></video>
       </div>
     </section>
 
