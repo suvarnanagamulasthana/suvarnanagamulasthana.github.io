@@ -386,9 +386,62 @@
       .contact-list li { flex-direction: column; gap: .15rem; }
     }
 
+    @keyframes hero-settle {
+      from { opacity: .7; transform: scale(1.055); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes rise-in {
+      from { opacity: 0; transform: translateY(1rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes gold-glint {
+      0%, 72% { transform: translateX(-140%); }
+      100% { transform: translateX(380%); }
+    }
+    .hero-image { animation: hero-settle 2.2s ease-out both; }
+    .eyebrow { animation: rise-in .7s .1s both; }
+    .hero h1 { animation: rise-in .8s .25s both; }
+    .hero-subtitle { animation: rise-in .8s .45s both; }
+    .trust-line { animation: rise-in .8s .65s both; }
+    nav a { transition: background-color .2s ease, transform .2s ease; }
+    nav a:hover { transform: translateY(-2px); }
+    .card, .festival {
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .card:hover, .festival:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .notice { position: relative; overflow: hidden; }
+    .notice::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 22%;
+      height: 5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      animation: gold-glint 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .motion-ready section {
+      opacity: 0;
+      transform: translateY(1.25rem);
+      transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+    }
+    .motion-ready section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      figure img { transition: none; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+      .motion-ready section { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -552,6 +605,22 @@
         console.error(error);
         document.getElementById("visitor-count").textContent = "Unavailable";
       });
+  </script>
+  <script>
+    if (window.IntersectionObserver && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("motion-ready");
+      var sectionObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll("main section").forEach(function (section) {
+        sectionObserver.observe(section);
+      });
+    }
   </script>
   <script>
     document.querySelectorAll("img").forEach(function (image) {
