@@ -494,7 +494,23 @@
   <footer>
     Managed by Suvarna Naga Moolasthana Seva Trust ®<br>
     Paniyooru village, Kapu Taluk, Udupi District · Suvarna Bari taravadu, Paniyoor
+    <p>Total visits: <span id="visitor-count">Loading…</span></p>
   </footer>
+  <script data-goatcounter="https://suvarnanagamulasthana.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    fetch("https://suvarnanagamulasthana.goatcounter.com/counter/%2F.json", { cache: "no-store" })
+      .then(function (response) {
+        if (!response.ok) throw new Error("Visitor count request failed: " + response.status);
+        return response.json();
+      })
+      .then(function (data) {
+        document.getElementById("visitor-count").textContent = new Intl.NumberFormat().format(data.count);
+      })
+      .catch(function (error) {
+        console.error(error);
+        document.getElementById("visitor-count").textContent = "Unavailable";
+      });
+  </script>
   <script>
     document.querySelectorAll("img").forEach(function (image) {
       image.addEventListener("error", function () {
